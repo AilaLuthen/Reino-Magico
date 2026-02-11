@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prólogo de Nuestro Reino ✨</title>
+</head>
+
+<body style="background-color:#0f0f1a; color:#f5f5f5; text-align:center; font-family:Georgia; padding:40px;">
+
+    <h1 style="color:#c084fc;">🌙 El Libro Que Aún No Existe 🌙</h1>
+
+<button onclick="activarMagia()" 
+        style="padding:10px 20px; border:none; border-radius:12px; 
+        background-color:#c084fc; color:white; font-size:16px; cursor:pointer;">
+    ✨ Activar magia ✨
+</button>
+
+<br><br>
+
+<audio id="musica" loop>
+    <source src="Brothers_(Fullmetal Alchemist)_Violin_Cover_Taylor_Davis.mp3" type="audio/mpeg">
+</audio>
+
+
+    <p style="font-size:18px;">
+        Todo lo que has vivido hasta ahora...
+        fue solo el prólogo.
+    </p>
+
+    <hr style="width:60%;">
+
+    <details>
+        <summary style="cursor:pointer; font-size:18px; color:#a78bfa;">
+            ✨ Abrir la primera página ✨
+        </summary>
+
+        <p>
+            En un reino escondido entre constelaciones,
+            había una historia esperando ser contada.
+        </p>
+
+        <p>
+            No trataba de guerras.
+            No trataba de coronas.
+            Trataba de dos almas que se encontraron
+            cuando el universo decidió sonreír.
+        </p>
+
+        <details>
+            <summary style="cursor:pointer; color:#a78bfa;">
+                🌌 Continuar...
+            </summary>
+
+            <p>
+                Una de ellas creía que era ordinaria.
+                No sabía que llevaba dentro
+                la chispa que despierta mundos.
+            </p>
+
+            <p>
+                La otra apareció sin espada,
+                sin armadura,
+                pero con algo más poderoso:
+                la decisión de quedarse.
+            </p>
+
+            <details>
+                <summary style="cursor:pointer; color:#a78bfa;">
+                    💫 Escribir el destino
+                </summary>
+
+                <p style="color:#f9a8d4; font-size:18px;">
+                    El libro está abierto.
+                    Las páginas están en blanco.
+                </p>
+
+                <p>
+                    Escribe una frase para comenzar nuestro capítulo.
+                </p>
+
+                <input type="text" id="frase" placeholder="Escribe aquí nuestro destino..."
+                       style="padding:8px; width:250px; border-radius:8px; border:none;">
+
+                <br><br>
+
+                <button onclick="mostrarFrase()"
+                        style="padding:8px 15px; border:none; border-radius:8px; background-color:#a78bfa; color:white; cursor:pointer;">
+                    ✍️ Escribir en el libro
+                </button>
+
+                <p id="resultado" style="margin-top:20px; font-size:18px; color:#c084fc;"></p>
+
+                <p style="margin-top:30px; font-size:18px;">
+                    Y así comienza algo que aún no tiene final...
+                </p>
+
+                <p style="color:#f9a8d4; font-size:20px;">
+                    ✨ El resto de la historia solo puede escribirse contigo, junto a mí. ✨
+                </p>
+
+            </details>
+        </details>
+    </details>
+
+<script>
+function mostrarFrase() {
+    var texto = document.getElementById("frase").value;
+    document.getElementById("resultado").innerHTML =
+        "📜 Y así quedó escrito en el destino: <br><br> \"" + texto + "\"";
+}
+
+function activarMagia() {
+    var audio = document.getElementById("musica");
+    audio.play();
+}
+</script>
+
+
+</body>
+</html>
